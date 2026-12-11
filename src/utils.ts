@@ -22,10 +22,7 @@ return response.data;
 }
 
 
-export function displayLocation(locationDetails:Location):void{
 
-
-}
 
 export function displayLocation(locationDetails:Location){
 
